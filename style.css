@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo{
+    width: 5%;
+    height: 5%;
+}
+.card-img-top{
+    width:100%;
+    height: 200px;
+    object-fit: contain;
+}
+.admin_image{
+width: 100px;
+object-fit: contain;
+}
+.cart_img{
+    width: 50px;
+    height: 50px;
+}
+.hidden-store {
+    background-color: #f8f9fa; /* similar to Bootstrap bg-light */
+    padding: 20px;
+    margin: 20px auto;
+    text-align: center;
+    border-radius: 5px;
+    max-width: 500px; /* optional, center and limit width */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.hidden-store h3 {
+    margin-bottom: 10px;
+    color: #0d6efd; /* matching Bootstrap text-primary */
+    font-size: 1.5rem;
+}
+
+.hidden-store p {
+    color: #212529; /* similar to default text color */
+    font-size: 1rem;
+}
+
+
